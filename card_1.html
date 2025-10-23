@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Price Card</title>
+  <style>
+    /* COMMON STYLE */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #fdfeff, #1e293b);
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    /* CARD CONTAINER */
+    .card {
+      background: #1e293b;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+      padding: 10px;
+      text-align: center;
+      width: 340px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+
+    /* IMAGE */
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      transition: transform 0.4s ease;
+    }
+    .card img:hover {
+      transform: scale(1.05);
+    }
+
+    /* TITLE */
+    .card h1 {
+      font-size: 1.8em;
+      margin: 20px 0 10px;
+      color: #facc15;
+    }
+
+    /* PRICE SECTION */
+    .price {
+      margin: 10px 0 25px;
+    }
+    .price b {
+      color: #10b981;
+      font-size: 1.5em;
+    }
+    .price del {
+      color: #ef4444; 
+      margin-left: 10px;
+    }
+    .price sup {
+      color: #fbbf24; 
+      margin-left: 5px;
+    }
+
+    /* BUTTON */
+    button {
+      background-color: #3b82f6;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 25px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: all 0.4s ease;
+    }
+    button:hover {
+      background-color: #2563eb;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(37,99,235,0.4);
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+   <img src="assets/pizza pic.jpg" width="180" alt="Pizza">
+   <h1>Pizza</h1>
+    <div class="price">
+      <p>"Slice of heaven in every bite".</p>
+    <p class="price"><strong>$20</strong><sub><del>$25</del> <strong>-20%</strong></sub></p>
+
+    <button class="buy-btn">Order Now</button>
+  </div>
+
+</body>
+</html>
